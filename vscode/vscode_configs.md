@@ -15,16 +15,24 @@ This is a compilation of some useful extensions and nice color themes for vscode
 
 ## Color themes
 
+* AMOLED Black Theme | Erfan khadivar | https://marketplace.visualstudio.com/items?itemName=rendinjast.amoled-black
 * Ayu | teabyii  | https://marketplace.visualstudio.com/items?itemName=teabyii.ayu
 * Ayu Mirage PowerUp | geisslerh  | https://marketplace.visualstudio.com/items?itemName=geisslerh.ayu-mirage-bold-italic
 * B&Y theme | Hugo Duthil | https://marketplace.visualstudio.com/items?itemName=swiip.b-and-y 
 * Celestial | Varun A P | https://marketplace.visualstudio.com/items?itemName=apvarun.celestial 
+* Color Theme | Cecil Jacob | https://marketplace.visualstudio.com/items?itemName=ceciljacob.code-color-theme
 * Dark Horizon | mcagampan | https://marketplace.visualstudio.com/items?itemName=mcagampan.dark-horizo
 * Dayle Rees Themes | dobbbri | https://marketplace.visualstudio.com/items?itemName=sldobri.dayle-rees-contrast
+* Delta Color Theme | Leif Niemczik | https://marketplace.visualstudio.com/items?itemName=leif-niemczik.delta-color-theme
+* Field Lights Theme | Sebastián Veggiani | https://marketplace.visualstudio.com/items?itemName=sveggiani.vscode-field-lights
+* gruvbox-black | Mandeep Sran | https://marketplace.visualstudio.com/items?itemName=mandeepsran.gruvbox-black
 * Horizon Theme | Alexander Nanberg | https://marketplace.visualstudio.com/items?itemName=alexandernanberg.horizon-theme-vscode
 * Iceberg Theme | cocopon | https://marketplace.visualstudio.com/items?itemName=cocopon.iceberg-theme
+* Kya | madprops | https://marketplace.visualstudio.com/items?itemName=madprops.kya
+* Lights Out | nedy | https://marketplace.visualstudio.com/items?itemName=nedy.lights-out
 * merko's blue theme | merko | https://marketplace.visualstudio.com/items?itemName=merko.blue-theme
 * Monokai Pro | monokai | https://marketplace.visualstudio.com/items?itemName=monokai.theme-monokai-pro-vscode
+* Moxer Theme | Equinusocio | https://marketplace.visualstudio.com/items?itemName=Equinusocio.moxer-theme
 * Night Owl | srah.drasner | https://marketplace.visualstudio.com/items?itemName=sdras.night-owl 
 * One Monokai Theme | Joshua Azemoh | https://marketplace.visualstudio.com/items?itemName=azemoh.one-monokai 
 * Sorcerer | MarkThomasMiller | https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere
