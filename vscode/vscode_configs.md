@@ -2,6 +2,17 @@
 
 This is a compilation of some useful extensions and nice color themes for vscode.
 
+## Extensions
+
+* Better C++ Syntax | Jeff Hykin | https://marketplace.visualstudio.com/items?itemName=jeff-hykin.better-cpp-syntax
+* C/C++ Extension Pack | Microsoft | https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack
+* C/C++ Snippets | Harsh | https://marketplace.visualstudio.com/items?itemName=hars.CppSnippets
+* CodeSnap | adpyke | https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap 
+* Doxigen Documentation Generator | Christoph Schlosser | https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen
+* Git Extension Pack | Don Jayamanne | https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack
+* Markdown All in One | Yu Zhang | https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
+* Pseudocode | Willumz | https://marketplace.visualstudio.com/items?itemName=willumz.generic-pseudocode
+
 ## Color themes
 
 * Ayu | teabyii  | https://marketplace.visualstudio.com/items?itemName=teabyii.ayu
