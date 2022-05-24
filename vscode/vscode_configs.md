@@ -40,5 +40,6 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 
 ## Fonts
 
+* Cascadia Code | Microsoft | https://github.com/microsoft/cascadia-code
 * Fira Code | tonsky | https://github.com/tonsky/FiraCode
 * JetBrains Mono | JetBrains | https://www.jetbrains.com/es-es/lp/mono/
