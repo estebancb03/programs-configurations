@@ -16,6 +16,7 @@ This is a compilation of some useful shortcuts for vscode.
 | Ctrl + `                        | Open terminal                                                |
 | Ctrl + Start                    | Navigate between open files                                  |
 | Ctrl + End                      | Navigate between open files                                  |
+| Ctrl + Comma                    | Settings                                                     |
 | Ctrl + Shift + V                | Markdown previewer                                           |
 | Ctrl + Shift + f                | Search                                                       |
 | Ctrl + Shift + G G              | Source control                                               |
