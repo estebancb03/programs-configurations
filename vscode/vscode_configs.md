@@ -1,6 +1,6 @@
 # **VSCode configurations**
 
-This is a compilation of some useful extensions and nice color themes for vscode.
+This is a compilation of some useful extensions, nice color themes and fonts for vscode.
 
 ## Extensions
 
@@ -37,3 +37,8 @@ This is a compilation of some useful extensions and nice color themes for vscode
 * One Monokai Theme | Joshua Azemoh | https://marketplace.visualstudio.com/items?itemName=azemoh.one-monokai 
 * Sorcerer | MarkThomasMiller | https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere
 * Winter is Coming Theme | John Papa |  https://marketplace.visualstudio.com/items?itemName=johnpapa.winteriscoming 
+
+## Fonts
+
+* Fira Code | tonsky | https://github.com/tonsky/FiraCode
+* JetBrains Mono | JetBrains | https://www.jetbrains.com/es-es/lp/mono/
