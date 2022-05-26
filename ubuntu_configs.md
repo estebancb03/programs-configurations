@@ -13,15 +13,39 @@ Then add the following to the end of the file:
 
 ```text
 export PS1='[\[\033[01;32m\]\h\[\033[00m\]:\[\033[01;36m\]\W\[\033[00m\]]\$ '
-
 ```
 
 And to finish you just have to save the changes and restart the terminal.
 
 ## Extensions
 
-* **clang**: sudo apt install clang
-* **cpplint**: sudo apt install python3-pip; pip3 install cpplint
-* **kcachegrind**: sudo apt-get install kcachegrind
-* **valgrind**: sudo apt install valgrind
-* **vscode**: sudo snap install --classic code
+### clang
+
+```text
+sudo apt install clang
+```
+
+### cpplint
+
+```text
+sudo apt install python3-pip
+pip3 install cpplint
+```
+
+### kcachegrind
+
+```text
+sudo apt-get install kcachegrind
+```
+
+### valgrind
+
+```text
+sudo apt install valgrind
+```
+
+### vscode
+
+```text
+sudo snap install --classic code
+```
