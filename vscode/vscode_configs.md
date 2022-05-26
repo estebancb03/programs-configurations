@@ -43,3 +43,15 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 * Cascadia Code | Microsoft | https://github.com/microsoft/cascadia-code
 * Fira Code | tonsky | https://github.com/tonsky/FiraCode
 * JetBrains Mono | JetBrains | https://www.jetbrains.com/es-es/lp/mono/
+
+To install a font you must first unzip the downloaded compressed file. This is done with the following command:
+
+```text
+unzip <filename>
+```
+
+To finish, you must move the files with the font variants (they are usually files with the extension .ttf) to the Linux fonts folder, using the following command:
+
+```text
+sudo mv *.ttf /usr/share/fonts/
+```
