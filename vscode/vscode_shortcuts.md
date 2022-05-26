@@ -35,6 +35,7 @@ This is a compilation of some useful shortcuts for vscode.
 | Ctrl + W                        | Close file                                                   |
 | Ctrl + K U                      | Close file and save changes                                  |
 | Ctrl + K W                      | Close all open files                                         |
+| Ctrl + K F                      | Close folder                                                 |
 | Ctrl + F                        | Search something in the file                                 |
 | Ctrl + F Ctrl + H               | Search and replace something in the file                     |
 | Ctrl + D                        | Select and add cursor to the next word equal to selected one |
