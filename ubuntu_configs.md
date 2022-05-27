@@ -12,10 +12,14 @@ nano ~/.bashrc
 Then add the following to the end of the file:
 
 ```text
-export PS1='[\[\033[01;32m\]\h\[\033[00m\]:\[\033[01;36m\]\W\[\033[00m\]]\$ '
+export PS1='\[\e[0m\][\[\e[0;2;38;5;36m\]\u\[\e[0m\]|\[\e[0;2;38;5;38m\]\W\[\e[0m\]]\[\e[0m\]\$ \[\e[0m\]'
 ```
 
-And to finish you just have to save the changes and restart the terminal.
+This script was just an example, you can create your own scripts with some generator like https://scriptim.github.io/bash-prompt-generator/. To finish you just have to save the changes and use the following command to see the changes:
+
+```text
+source ~/.bashrc
+```
 
 ## Extensions
 
