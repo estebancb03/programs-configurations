@@ -36,6 +36,12 @@ sudo apt install python3-pip
 pip3 install cpplint
 ```
 
+### git
+
+```text
+sudo apt-get install git
+```
+
 ### kcachegrind
 
 ```text
