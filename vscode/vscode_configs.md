@@ -10,7 +10,9 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 * CodeSnap | adpyke | https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap 
 * Doxigen Documentation Generator | Christoph Schlosser | https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen
 * Git Extension Pack | Don Jayamanne | https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack
+* GitHub Pull Requests and Issues | GitHub | https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github
 * Markdown All in One | Yu Zhang | https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
+* Remote - WSL | Microsoft | https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl
 * Pseudocode | Willumz | https://marketplace.visualstudio.com/items?itemName=willumz.generic-pseudocode
 
 ## Color themes
