@@ -12,6 +12,7 @@ This is a compilation of some useful shortcuts for vscode.
 | Ctrl + O Ctrl + K               | Open folder                                                  |
 | Ctrl + P                        | Open file browser                                            |
 | Ctrl + Shift + P                | Open vscode browser                                          |
+| Ctrl + Shift + N                | Open new window                                              |
 | Ctrl + Enter                    | Open file and put it in the other screen half                |
 | Ctrl + `                        | Open terminal                                                |
 | Ctrl + Start                    | Navigate between open files                                  |
@@ -24,6 +25,7 @@ This is a compilation of some useful shortcuts for vscode.
 | Ctrl + K Ctrl + T               | Select color theme                                           |
 | Ctrl + K Z                      | Activate zen mode                                            |
 | Fn + F11                        | Activate Fullscreaen mode                                    |
+| Alt + Fn + F4                   | Close window                                                 |
 
 
 ## Shortcuts for doing things in current file
