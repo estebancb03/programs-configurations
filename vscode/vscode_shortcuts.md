@@ -15,6 +15,8 @@ This is a compilation of some useful shortcuts for vscode.
 | Ctrl + Shift + N                | Open new window                                              |
 | Ctrl + Enter                    | Open file and put it in the other screen half                |
 | Ctrl + `                        | Open terminal                                                |
+| Ctrl + Shift + `                | Open new terminal                                            |
+| Ctrl + Shift + 5                | Split terminal                                               |
 | Ctrl + Start                    | Navigate between open files                                  |
 | Ctrl + End                      | Navigate between open files                                  |
 | Ctrl + Comma                    | Settings                                                     |
