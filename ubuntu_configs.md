@@ -54,6 +54,12 @@ sudo apt-get install git
 sudo apt-get install kcachegrind
 ```
 
+### openmpi
+
+```text
+sudo apt install openmpi-bin
+```
+
 ### valgrind
 
 ```text
