@@ -14,6 +14,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 * Markdown All in One | Yu Zhang | https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
 * Remote - WSL | Microsoft | https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl
 * Pseudocode | Willumz | https://marketplace.visualstudio.com/items?itemName=willumz.generic-pseudocode
+* vscode-pdf | tomoki1207 | https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf
 
 ## Color themes
 
