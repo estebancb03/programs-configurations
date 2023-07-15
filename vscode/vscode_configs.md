@@ -4,54 +4,89 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 
 ## Extensions
 
-* Better C++ Syntax | Jeff Hykin | https://marketplace.visualstudio.com/items?itemName=jeff-hykin.better-cpp-syntax
-* C/C++ Extension Pack | Microsoft | https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack
-* C/C++ Snippets | Harsh | https://marketplace.visualstudio.com/items?itemName=hars.CppSnippets
-* CodeSnap | adpyke | https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap 
-* Doxigen Documentation Generator | Christoph Schlosser | https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen
-* Git Extension Pack | Don Jayamanne | https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack
-* GitHub Pull Requests and Issues | GitHub | https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github
-* Markdown All in One | Yu Zhang | https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
-* Remote - WSL | Microsoft | https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl
-* Pseudocode | Willumz | https://marketplace.visualstudio.com/items?itemName=willumz.generic-pseudocode
-* vscode-pdf | tomoki1207 | https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf
+### General purpouse
+* Git Extension Pack | Don Jayamanne | [Link](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)
+* GitHub Pull Requests and Issues | GitHub | [Link](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
+* CodeSnap | adpyke | [Link](https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap) 
+* Color Picker | anseki | [Link](https://marketplace.visualstudio.com/items?itemName=anseki.vscode-color)
+* vscode-pdf | tomoki1207 | [Link](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf)
+* Markdown All in One | Yu Zhang | [Link](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
+* Remote - WSL | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
+  
+### JavaScript
+* CodiumAI | CodiumAI - Generate Meaningful Tests | [Link](https://marketplace.visualstudio.com/items?itemName=Codium.codium)
+* JavaScript (ES6) code snippets | charalampos karypidis | [Link](https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets)
+* ES7+ React/Redux/React-Native snippets | dsznajder | [Link](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
+* npm Intellisense | Christian Kohler | [Link](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense)
+* Prettier - Code formatter | Prettier | [Link](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+* Version Lens | pflannery | [Link](https://marketplace.visualstudio.com/items?itemName=pflannery.vscode-versionlens)
+
+### HTML 
+* HTML Format | Mohamed Akram | [Link](https://marketplace.visualstudio.com/items?itemName=mohd-akram.vscode-html-format)
+
+### CSS
+* HTML CSS Support | ecmel | [Link](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
+* CSS Navigation | pucelle | [Link](https://marketplace.visualstudio.com/items?itemName=pucelle.vscode-css-navigation)
+* CSS Flexbox Cheatsheet | Dzhavat Ushev | [Link](https://marketplace.visualstudio.com/items?itemName=dzhavat.css-flexbox-cheatsheet)
+* Tailwind CSS IntelliSense | Tailwind Labs | [Link](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
+
+### Python
+* Python Extension Pack | Don Jayamanne | [Link](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python-extension-pack)
+* python snippets | Ferhat Yalçın | [Link](https://marketplace.visualstudio.com/items?itemName=frhtylcn.pythonsnippets)
+
+### C++
+
+* Better C++ Syntax | Jeff Hykin | [Link](https://marketplace.visualstudio.com/items?itemName=jeff-hykin.better-cpp-syntax)
+* C/C++ Extension Pack | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools-extension-pack)
+* C/C++ Snippets | Harsh | [Link](https://marketplace.visualstudio.com/items?itemName=hars.CppSnippets)
+* Doxigen Documentation Generator | Christoph Schlosser | [Link](https://marketplace.visualstudio.com/items?itemName=cschlosser.doxdocgen)
+
+### Java
+* Extension Pack for Java | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
+* IntelliCode | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)
+
+## Icon themes
+* Fluent Icons | Miguel Solorio | [Link](https://marketplace.visualstudio.com/items?itemName=miguelsolorio.fluent-icons)
+* Material Icon Theme | Philipp Kief | [Link](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 
 ## Color themes
 
-* AMOLED Black Theme | Erfan khadivar | https://marketplace.visualstudio.com/items?itemName=rendinjast.amoled-black
-* Ayu | teabyii  | https://marketplace.visualstudio.com/items?itemName=teabyii.ayu
-* Ayu Mirage PowerUp | geisslerh  | https://marketplace.visualstudio.com/items?itemName=geisslerh.ayu-mirage-bold-italic
-* B&Y theme | Hugo Duthil | https://marketplace.visualstudio.com/items?itemName=swiip.b-and-y 
-* Black Material Theme | Yan Yanishevskyi | https://marketplace.visualstudio.com/items?itemName=YanYanishevskyi.black-material
-* Celestial | Varun A P | https://marketplace.visualstudio.com/items?itemName=apvarun.celestial 
-* Color Theme | Cecil Jacob | https://marketplace.visualstudio.com/items?itemName=ceciljacob.code-color-theme
-* Dark Horizon | mcagampan | https://marketplace.visualstudio.com/items?itemName=mcagampan.dark-horizo
-* Dayle Rees Themes | dobbbri | https://marketplace.visualstudio.com/items?itemName=sldobri.dayle-rees-contrast
-* Delta Color Theme | Leif Niemczik | https://marketplace.visualstudio.com/items?itemName=leif-niemczik.delta-color-theme
-* Dominator | tomocy | https://marketplace.visualstudio.com/items?itemName=tomocy.dominator
-* Field Lights Theme | Sebastián Veggiani | https://marketplace.visualstudio.com/items?itemName=sveggiani.vscode-field-lights
-* Gotham | Michal Jach | https://marketplace.visualstudio.com/items?itemName=MichalJach.gotham
-* gruvbox-black | Mandeep Sran | https://marketplace.visualstudio.com/items?itemName=mandeepsran.gruvbox-black
-* Harcore | Daniel Probst | https://marketplace.visualstudio.com/items?itemName=daenuprobst.hardcore-theme
-* Horizon Theme | Alexander Nanberg | https://marketplace.visualstudio.com/items?itemName=alexandernanberg.horizon-theme-vscode
-* Iceberg Theme | cocopon | https://marketplace.visualstudio.com/items?itemName=cocopon.iceberg-theme
-* Kya | madprops | https://marketplace.visualstudio.com/items?itemName=madprops.kya
-* Lights Out | nedy | https://marketplace.visualstudio.com/items?itemName=nedy.lights-out
-* merko's blue theme | merko | https://marketplace.visualstudio.com/items?itemName=merko.blue-theme
-* Monokai Pro | monokai | https://marketplace.visualstudio.com/items?itemName=monokai.theme-monokai-pro-vscode
-* Moxer Theme | Equinusocio | https://marketplace.visualstudio.com/items?itemName=Equinusocio.moxer-theme
-* Nautilus | Sam Marxz | https://marketplace.visualstudio.com/items?itemName=sammarxz.nautiulus-theme
-* Night Owl | srah.drasner | https://marketplace.visualstudio.com/items?itemName=sdras.night-owl 
-* One Monokai Theme | Joshua Azemoh | https://marketplace.visualstudio.com/items?itemName=azemoh.one-monokai 
-* Roketi Theme | Marco Aurélio | https://marketplace.visualstudio.com/items?itemName=omarcoaur3lio.roteki-theme
-* Sorcerer | MarkThomasMiller | https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere
-* Winter is Coming Theme | John Papa |  https://marketplace.visualstudio.com/items?itemName=johnpapa.winteriscoming 
+* AMOLED Black Theme | Erfan khadivar | [Link](https://marketplace.visualstudio.com/items?itemName=rendinjast.amoled-black)
+* Ayu | teabyii  | [Link](https://marketplace.visualstudio.com/items?itemName=teabyii.ayu)
+* Ayu Mirage PowerUp | geisslerh  | [Link](https://marketplace.visualstudio.com/items?itemName=geisslerh.ayu-mirage-bold-italic)
+* B&Y theme | Hugo Duthil | [Link](https://marketplace.visualstudio.com/items?itemName=swiip.b-and-y) 
+* Black Material Theme | Yan Yanishevskyi | [Link](https://marketplace.visualstudio.com/items?itemName=YanYanishevskyi.black-material)
+* Celestial | Varun A P | [Link](https://marketplace.visualstudio.com/items?itemName=apvarun.celestial) 
+* Color Theme | Cecil Jacob | [Link](https://marketplace.visualstudio.com/items?itemName=ceciljacob.code-color-theme)
+* Dark Horizon | mcagampan | [Link](https://marketplace.visualstudio.com/items?itemName=mcagampan.dark-horizo)
+* Dayle Rees Themes | dobbbri | [Link](https://marketplace.visualstudio.com/items?itemName=sldobri.dayle-rees-contrast)
+* Delta Color Theme | Leif Niemczik | [Link](https://marketplace.visualstudio.com/items?itemName=leif-niemczik.delta-color-theme)
+* Dominator | tomocy | [Link](https://marketplace.visualstudio.com/items?itemName=tomocy.dominator)
+* Field Lights Theme | Sebastián Veggiani | [Link](https://marketplace.visualstudio.com/items?itemName=sveggiani.vscode-field-lights)
+* Gotham | Michal Jach | [Link](https://marketplace.visualstudio.com/items?itemName=MichalJach.gotham)
+* gruvbox-black | Mandeep Sran | [Link](https://marketplace.visualstudio.com/items?itemName=mandeepsran.gruvbox-black)
+* Harcore | Daniel Probst | [Link](https://marketplace.visualstudio.com/items?itemName=daenuprobst.hardcore-theme)
+* Horizon Theme | Alexander Nanberg | [Link](https://marketplace.visualstudio.com/items?itemName=alexandernanberg.horizon-theme-vscode)
+* Iceberg Theme | cocopon | [Link](https://marketplace.visualstudio.com/items?itemName=cocopon.iceberg-theme)
+* Kya | madprops | [Link](https://marketplace.visualstudio.com/items?itemName=madprops.kya)
+* Lights Out | nedy | [Link](https://marketplace.visualstudio.com/items?itemName=nedy.lights-out)
+* merko's blue theme | merko | [Link](https://marketplace.visualstudio.com/items?itemName=merko.blue-theme)
+* Monokai Pro | monokai | [Link](https://marketplace.visualstudio.com/items?itemName=monokai.theme-monokai-pro-vscode)
+* Moxer Theme | Equinusocio | [Link](https://marketplace.visualstudio.com/items?itemName=Equinusocio.moxer-theme)
+* Nautilus | Sam Marxz | [Link](https://marketplace.visualstudio.com/items?itemName=sammarxz.nautiulus-theme)
+* Night Owl | srah.drasner | [Link](https://marketplace.visualstudio.com/items?itemName=sdras.night-owl)
+* One Monokai Theme | Joshua Azemoh | [Link](https://marketplace.visualstudio.com/items?itemName=azemoh.one-monokai)
+* Panda Theme | Panda Theme | [Link](https://marketplace.visualstudio.com/items?itemName=tinkertrain.theme-panda)
+* poimandres | poimandres | [Link](https://marketplace.visualstudio.com/items?itemName=pmndrs.pmndrs)
+* Roketi Theme | Marco Aurélio | [Link](https://marketplace.visualstudio.com/items?itemName=omarcoaur3lio.roteki-theme)
+* Sorcerer | MarkThomasMiller | [Link](https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere)
+* Winter is Coming Theme | John Papa | [Link](https://marketplace.visualstudio.com/items?itemName=johnpapa.winteriscoming)
 
 ## Fonts
 
-* Cascadia Code | Microsoft | https://github.com/microsoft/cascadia-code
-* Fira Code | tonsky | https://github.com/tonsky/FiraCode
-* JetBrains Mono | JetBrains | https://www.jetbrains.com/es-es/lp/mono/
+* Cascadia Code | Microsoft | [Link](https://github.com/microsoft/cascadia-code)
+* Fira Code | tonsky | [Link](https://github.com/tonsky/FiraCode)
+* JetBrains Mono | JetBrains | [Link](https://www.jetbrains.com/es-es/lp/mono/)
 
 To install a font you must first unzip the downloaded compressed file. This is done with the following command:
 
