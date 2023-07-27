@@ -4,36 +4,38 @@ This is a compilation of some useful shortcuts for vscode.
 
 ## Shortcuts for navigation in vscode and files
 
-| Command                         | Fuctionality                                                 |
-|---------------------------------|--------------------------------------------------------------|
-| Ctrl + N                        | Create new file                                              |
-| Ctrl + Supr                     | Delete file                                                  |
-| Ctrl + O                        | Open file                                                    |
-| Ctrl + O Ctrl + K               | Open folder                                                  |
-| Ctrl + P                        | Open file browser                                            |
-| Ctrl + Shift + P                | Open vscode browser                                          |
-| Ctrl + Shift + N                | Open new window                                              |
-| Ctrl + Enter                    | Open file and put it in the other screen half                |
-| Ctrl + `                        | Open terminal                                                |
-| Ctrl + Shift + `                | Open new terminal                                            |
-| Ctrl + Shift + 5                | Split terminal                                               |
-| Ctrl + Start                    | Navigate between open files                                  |
-| Ctrl + End                      | Navigate between open files                                  |
-| Ctrl + Comma                    | Settings                                                     |
-| Ctrl + Shift + V                | Markdown previewer                                           |
-| Ctrl + Shift + f                | Search                                                       |
-| Ctrl + Shift + G G              | Source control                                               |
-| Ctrl + Shift + X                | Extensions                                                   |
-| Ctrl + K Ctrl + T               | Select color theme                                           |
-| Ctrl + K Z                      | Activate zen mode                                            |
-| Fn + F11                        | Activate Fullscreaen mode                                    |
-| Alt + Fn + F4                   | Close window                                                 |
-
+| Command            | Fuctionality                                  |
+| ------------------ | --------------------------------------------- |
+| Ctrl + B           | Open/close activity bar                       |
+| Ctrl + N           | Create new file                               |
+| Ctrl + Supr        | Delete file                                   |
+| Ctrl + O           | Open file                                     |
+| Ctrl + O Ctrl + K  | Open folder                                   |
+| Ctrl + P           | Open file browser                             |
+| Ctrl + Shift + P   | Open vscode browser                           |
+| Ctrl + Shift + N   | Open new window                               |
+| Ctrl + Enter       | Open file and put it in the other screen half |
+| Ctrl + `           | Open terminal                                 |
+| Ctrl + Shift + `   | Open new terminal                             |
+| Ctrl + Shift + 5   | Split terminal                                |
+| Ctrl + Start       | Navigate between open files                   |
+| Ctrl + End         | Navigate between open files                   |
+| Ctrl + Comma       | Settings                                      |
+| Ctrl + Shift + V   | Markdown previewer                            |
+| Ctrl + Shift + E   | Explorer                                      |
+| Ctrl + Shift + F   | Search                                        |
+| Ctrl + Shift + G G | Source control                                |
+| Ctrl + Shift + X   | Extensions                                    |
+| Ctrl + K Ctrl + T  | Select color theme                            |
+| Ctrl + K Z         | Activate zen mode                             |
+| Ctrl + K P         | Open navigator                                |
+| Fn + F11           | Activate Fullscreaen mode                     |
+| Alt + Fn + F4      | Close window                                  |
 
 ## Shortcuts for doing things in current file
 
 | Command                         | Fuctionality                                                 |
-|---------------------------------|--------------------------------------------------------------|
+| ------------------------------- | ------------------------------------------------------------ |
 | Ctrl + S                        | Save changes                                                 |
 | Ctrl + Shift + S                | Save file as                                                 |
 | Ctrl + W                        | Close file                                                   |
