@@ -38,6 +38,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - CSS Flexbox Cheatsheet | Dzhavat Ushev | [Link](https://marketplace.visualstudio.com/items?itemName=dzhavat.css-flexbox-cheatsheet)
 - Bootstrap 5 CDN Snippet with AMP Page | Jinoy Varghese | [Link](https://marketplace.visualstudio.com/items?itemName=JinoyVarghese.bootstrap-4-cdn-snippet)
 - Tailwind CSS IntelliSense | Tailwind Labs | [Link](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
+- SCSS Formatter | Sibiraj | [Link](https://marketplace.visualstudio.com/items?itemName=sibiraj-s.vscode-scss-formatter)
 
 ### Python
 
