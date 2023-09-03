@@ -14,6 +14,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Color Picker | anseki | [Link](https://marketplace.visualstudio.com/items?itemName=anseki.vscode-color)
 - vscode-pdf | tomoki1207 | [Link](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf)
 - Markdown All in One | Yu Zhang | [Link](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
+- Live Server | Ritwick Dey | [Link](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 - Remote - WSL | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
 
 ### JavaScript
@@ -31,9 +32,11 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 
 ### CSS
 
+- IntelliSense for CSS class names in HTML | Zignd | [Link](https://marketplace.visualstudio.com/items?itemName=Zignd.html-css-class-completion)
 - HTML CSS Support | ecmel | [Link](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
 - CSS Navigation | pucelle | [Link](https://marketplace.visualstudio.com/items?itemName=pucelle.vscode-css-navigation)
 - CSS Flexbox Cheatsheet | Dzhavat Ushev | [Link](https://marketplace.visualstudio.com/items?itemName=dzhavat.css-flexbox-cheatsheet)
+- Bootstrap 5 CDN Snippet with AMP Page | Jinoy Varghese | [Link](https://marketplace.visualstudio.com/items?itemName=JinoyVarghese.bootstrap-4-cdn-snippet)
 - Tailwind CSS IntelliSense | Tailwind Labs | [Link](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 
 ### Python
