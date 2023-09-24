@@ -105,7 +105,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "workbench.editor.showTabs": false,
   "workbench.productIconTheme": "fluent-icons",
   "workbench.iconTheme": "material-icon-theme",
-  "workbench.statusBar.visible": false,
+  "workbench.statusBar.visible": true,
   "workbench.activityBar.visible": false,
   "window.commandCenter": false,
   "editor.minimap.enabled": false,
