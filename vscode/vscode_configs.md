@@ -69,6 +69,8 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Ayu Mirage PowerUp | geisslerh | [Link](https://marketplace.visualstudio.com/items?itemName=geisslerh.ayu-mirage-bold-italic)
 - B&Y theme | Hugo Duthil | [Link](https://marketplace.visualstudio.com/items?itemName=swiip.b-and-y)
 - Black Material Theme | Yan Yanishevskyi | [Link](https://marketplace.visualstudio.com/items?itemName=YanYanishevskyi.black-material)
+- Catppuccin for VSCode | Catppuccin | [Link](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc)
+- Catppuccin Noctis | Alex Dauenhauer | [Link](https://marketplace.visualstudio.com/items?itemName=AlexDauenhauer.catppuccin-noctis)
 - Celestial | Varun A P | [Link](https://marketplace.visualstudio.com/items?itemName=apvarun.celestial)
 - Color Theme | Cecil Jacob | [Link](https://marketplace.visualstudio.com/items?itemName=ceciljacob.code-color-theme)
 - Dark Horizon | mcagampan | [Link](https://marketplace.visualstudio.com/items?itemName=mcagampan.dark-horizo)
@@ -95,7 +97,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Sorcerer | MarkThomasMiller | [Link](https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere)
 - Winter is Coming Theme | John Papa | [Link](https://marketplace.visualstudio.com/items?itemName=johnpapa.winteriscoming)
 
-## Configuration file
+## Settings file
 
 ```
 {
@@ -105,9 +107,10 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "workbench.iconTheme": "material-icon-theme",
   "workbench.statusBar.visible": false,
   "workbench.activityBar.visible": false,
+  "window.commandCenter": false,
   "editor.minimap.enabled": false,
   "editor.tabSize": 2,
-  "editor.cursorStyle": "underline-thin",
+  "editor.cursorStyle": "line-thin",
   "editor.scrollbar.vertical": "hidden",
   "editor.overviewRulerBorder": false,
   "editor.hideCursorInOverviewRuler": true,
@@ -118,9 +121,13 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "editor.fontSize": 13,
   "editor.fontFamily": "JetBrains Mono, Fira Code , Consolas",
   "editor.fontLigatures": true,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
   "indenticator.width": 0.1,
   "indenticator.color.dark": "rgba(255, 255, 255, 0.1)",
   "breadcrumbs.enabled": false,
+  "git.confirmSync": false,
+  "git.enableSmartCommit": true,
 }
 
 ```
