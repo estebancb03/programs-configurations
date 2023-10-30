@@ -112,6 +112,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "editor.tabSize": 2,
   "editor.cursorStyle": "line-thin",
   "editor.scrollbar.vertical": "hidden",
+  "editor.wordWrap": "on",
   "editor.overviewRulerBorder": false,
   "editor.hideCursorInOverviewRuler": true,
   "editor.formatOnSave": true,
