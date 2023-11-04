@@ -20,6 +20,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 ### JavaScript
 
 - CodiumAI | CodiumAI - Generate Meaningful Tests | [Link](https://marketplace.visualstudio.com/items?itemName=Codium.codium)
+- Console Ninja | Wallaby.js | [Link](https://marketplace.visualstudio.com/items?itemName=WallabyJs.console-ninja)
 - JavaScript (ES6) code snippets | charalampos karypidis | [Link](https://marketplace.visualstudio.com/items?itemName=xabikos.JavaScriptSnippets)
 - ES7+ React/Redux/React-Native snippets | dsznajder | [Link](https://marketplace.visualstudio.com/items?itemName=dsznajder.es7-react-js-snippets)
 - npm Intellisense | Christian Kohler | [Link](https://marketplace.visualstudio.com/items?itemName=christian-kohler.npm-intellisense)
@@ -57,10 +58,17 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Extension Pack for Java | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 - IntelliCode | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)
 
-## Icon themes
+## File themes
 
 - Fluent Icons | Miguel Solorio | [Link](https://marketplace.visualstudio.com/items?itemName=miguelsolorio.fluent-icons)
+
+## Icon themes
+
+- JetBrains Icon Theme | Chad Adams | [Link](https://marketplace.visualstudio.com/items?itemName=chadalen.vscode-jetbrains-icon-theme)
 - Material Icon Theme | Philipp Kief | [Link](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
+- Material Theme Icons | Equinusocio | [Link](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme-icons)
+- Quill Icons | Chad Donohue | [Link](https://marketplace.visualstudio.com/items?itemName=cdonohue.quill-icons)
+- Symbols | Miguel Solorio | [Link](https://marketplace.visualstudio.com/items?itemName=miguelsolorio.symbols)
 
 ## Color themes
 
@@ -72,6 +80,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Catppuccin for VSCode | Catppuccin | [Link](https://marketplace.visualstudio.com/items?itemName=Catppuccin.catppuccin-vsc)
 - Catppuccin Noctis | Alex Dauenhauer | [Link](https://marketplace.visualstudio.com/items?itemName=AlexDauenhauer.catppuccin-noctis)
 - Celestial | Varun A P | [Link](https://marketplace.visualstudio.com/items?itemName=apvarun.celestial)
+- Community Material Theme | Equinusocio | [Link](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-community-material-theme)
 - Color Theme | Cecil Jacob | [Link](https://marketplace.visualstudio.com/items?itemName=ceciljacob.code-color-theme)
 - Dark Horizon | mcagampan | [Link](https://marketplace.visualstudio.com/items?itemName=mcagampan.dark-horizo)
 - Dayle Rees Themes | dobbbri | [Link](https://marketplace.visualstudio.com/items?itemName=sldobri.dayle-rees-contrast)
