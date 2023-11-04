@@ -107,6 +107,8 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "workbench.iconTheme": "material-icon-theme",
   "workbench.statusBar.visible": true,
   "workbench.activityBar.visible": false,
+  "workbench.activityBar.location": "hidden",
+  "workbench.tree.indent": 20,
   "window.commandCenter": false,
   "editor.minimap.enabled": false,
   "editor.tabSize": 2,
