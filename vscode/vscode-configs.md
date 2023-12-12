@@ -140,6 +140,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "breadcrumbs.enabled": false,
   "git.confirmSync": false,
   "git.enableSmartCommit": true,
+  "terminal.integrated.fontFamily": "FiraCode Nerd Font"
 }
 
 ```
