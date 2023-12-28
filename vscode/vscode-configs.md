@@ -15,6 +15,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - vscode-pdf | tomoki1207 | [Link](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf)
 - Markdown All in One | Yu Zhang | [Link](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 - Live Server | Ritwick Dey | [Link](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
+- Polacode | P & P | [Link](https://marketplace.visualstudio.com/items?itemName=pnp.polacode)
 - Remote - WSL | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl)
 
 ### JavaScript
@@ -39,6 +40,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - CSS Flexbox Cheatsheet | Dzhavat Ushev | [Link](https://marketplace.visualstudio.com/items?itemName=dzhavat.css-flexbox-cheatsheet)
 - Bootstrap 5 CDN Snippet with AMP Page | Jinoy Varghese | [Link](https://marketplace.visualstudio.com/items?itemName=JinoyVarghese.bootstrap-4-cdn-snippet)
 - Tailwind CSS IntelliSense | Tailwind Labs | [Link](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
+- Tailwind Fold | Stivo | [Link](https://marketplace.visualstudio.com/items?itemName=stivo.tailwind-fold)
 - SCSS Formatter | Sibiraj | [Link](https://marketplace.visualstudio.com/items?itemName=sibiraj-s.vscode-scss-formatter)
 
 ### Python
@@ -104,6 +106,8 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - poimandres | poimandres | [Link](https://marketplace.visualstudio.com/items?itemName=pmndrs.pmndrs)
 - Roketi Theme | Marco Aurélio | [Link](https://marketplace.visualstudio.com/items?itemName=omarcoaur3lio.roteki-theme)
 - Sorcerer | MarkThomasMiller | [Link](https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere)
+- Tokio Night | enkia | [Link](https://marketplace.visualstudio.com/items?itemName=enkia.tokyo-night)
+- Tokio Night Dark | Andrew X.Shah | [Link](https://marketplace.visualstudio.com/items?itemName=drewxs.tokyo-night-dark)
 - Winter is Coming Theme | John Papa | [Link](https://marketplace.visualstudio.com/items?itemName=johnpapa.winteriscoming)
 
 ## Settings file
