@@ -45,9 +45,10 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 
 ### Python
 
-- PyTorch Snippets | SBSnippets | [Link](https://marketplace.visualstudio.com/items?itemName=SBSnippets.pytorch-snippets)
+- Python | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 - Python Extension Pack | Don Jayamanne | [Link](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python-extension-pack)
 - python snippets | Ferhat Yalçın | [Link](https://marketplace.visualstudio.com/items?itemName=frhtylcn.pythonsnippets)
+- PyTorch Snippets | SBSnippets | [Link](https://marketplace.visualstudio.com/items?itemName=SBSnippets.pytorch-snippets)
 
 ### C++
 
