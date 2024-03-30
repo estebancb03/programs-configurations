@@ -45,6 +45,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 
 ### Python
 
+- PyTorch Snippets | SBSnippets | [Link](https://marketplace.visualstudio.com/items?itemName=SBSnippets.pytorch-snippets)
 - Python Extension Pack | Don Jayamanne | [Link](https://marketplace.visualstudio.com/items?itemName=donjayamanne.python-extension-pack)
 - python snippets | Ferhat Yalçın | [Link](https://marketplace.visualstudio.com/items?itemName=frhtylcn.pythonsnippets)
 
@@ -63,9 +64,11 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 ## File themes
 
 - Fluent Icons | Miguel Solorio | [Link](https://marketplace.visualstudio.com/items?itemName=miguelsolorio.fluent-icons)
+- Material Product Icons | Philipp Kief | [Link](https://marketplace.visualstudio.com/items?itemName=PKief.material-product-icons)
 
 ## Icon themes
 
+- Atom Material Icons | Atom Material | [Link](https://marketplace.visualstudio.com/items?itemName=AtomMaterial.a-file-icon-vscode)
 - JetBrains Icon Theme | Chad Adams | [Link](https://marketplace.visualstudio.com/items?itemName=chadalen.vscode-jetbrains-icon-theme)
 - Material Icon Theme | Philipp Kief | [Link](https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme)
 - Material Theme Icons | Equinusocio | [Link](https://marketplace.visualstudio.com/items?itemName=Equinusocio.vsc-material-theme-icons)
