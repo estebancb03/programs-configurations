@@ -61,6 +61,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 
 - Extension Pack for Java | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 - IntelliCode | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)
+- Spring Boot | VMware | [Link](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-boot-dev-pack)
 
 ## File themes
 
