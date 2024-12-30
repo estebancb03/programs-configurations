@@ -12,6 +12,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Subtle Match Brackets | Rafa Mel | [Link](https://marketplace.visualstudio.com/items?itemName=rafamel.subtle-brackets)
 - CodeSnap | adpyke | [Link](https://marketplace.visualstudio.com/items?itemName=adpyke.codesnap)
 - Color Picker | anseki | [Link](https://marketplace.visualstudio.com/items?itemName=anseki.vscode-color)
+- Docker | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 - vscode-pdf | tomoki1207 | [Link](https://marketplace.visualstudio.com/items?itemName=tomoki1207.pdf)
 - Markdown All in One | Yu Zhang | [Link](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 - Live Server | Ritwick Dey | [Link](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
