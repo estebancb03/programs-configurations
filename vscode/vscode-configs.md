@@ -7,6 +7,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 ### General purpouse
 
 - Git Extension Pack | Don Jayamanne | [Link](https://marketplace.visualstudio.com/items?itemName=donjayamanne.git-extension-pack)
+- GitHub Actions | GitHub | [Link](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-github-actions)
 - GitHub Pull Requests and Issues | GitHub | [Link](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
 - Indenticator | SirTori | [Link](https://marketplace.visualstudio.com/items?itemName=SirTori.indenticator)
 - Subtle Match Brackets | Rafa Mel | [Link](https://marketplace.visualstudio.com/items?itemName=rafamel.subtle-brackets)
