@@ -119,6 +119,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Sorcerer | MarkThomasMiller | [Link](https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere)
 - Tokio Night | enkia | [Link](https://marketplace.visualstudio.com/items?itemName=enkia.tokyo-night)
 - Tokio Night Dark | Andrew X.Shah | [Link](https://marketplace.visualstudio.com/items?itemName=drewxs.tokyo-night-dark)
+- Vesper | Rauno Freiberg | [Link](https://marketplace.visualstudio.com/items?itemName=raunofreiberg.vesper)
 - Winter is Coming Theme | John Papa | [Link](https://marketplace.visualstudio.com/items?itemName=johnpapa.winteriscoming)
 
 ## Settings file
@@ -130,11 +131,12 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "workbench.productIconTheme": "fluent-icons",
   "workbench.iconTheme": "material-icon-theme",
   "workbench.statusBar.visible": true,
-  "workbench.activityBar.visible": false,
-  "workbench.activityBar.location": "hidden",
+  "workbench.sideBar.location": "right",
+  "workbench.activityBar.location": "top",
   "workbench.tree.indent": 20,
   "window.commandCenter": false,
   "editor.minimap.enabled": false,
+  "editor.cursorBlinking": "expand"
   "editor.tabSize": 2,
   "editor.cursorStyle": "line-thin",
   "editor.scrollbar.vertical": "hidden",
@@ -155,7 +157,10 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "breadcrumbs.enabled": false,
   "git.confirmSync": false,
   "git.enableSmartCommit": true,
-  "terminal.integrated.fontFamily": "FiraCode Nerd Font"
+  "terminal.integrated.fontFamily": "JetBrains Mono, FiraCode, Consolas",
+  "terminal.integrated.fontLigatures.enabled": true,
+  "terminal.integrated.suggest.enabled": true,
+  "terminal.integrated.cursorBlinking": true
 }
 
 ```
