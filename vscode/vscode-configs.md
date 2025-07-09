@@ -24,6 +24,16 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Dev Containers | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
 - Docker | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
 
+### AI
+
+- Cline | Cline | [Link](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev)
+- GitHub Copilot | GitHub | [Link](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot)
+- GitHub Copilot Chat | GitHub | [Link](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat)
+
+### Data bases
+
+- PostgreSQL | Microsoft | [Link](https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql)
+
 ### JavaScript
 
 - CodiumAI | CodiumAI - Generate Meaningful Tests | [Link](https://marketplace.visualstudio.com/items?itemName=Codium.codium)
