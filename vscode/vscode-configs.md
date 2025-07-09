@@ -95,6 +95,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 
 ## Color themes
 
+- 1984 | juanmnl | [Link](https://marketplace.visualstudio.com/items?itemName=juanmnl.vscode-theme-1984)
 - AMOLED Black Theme | Erfan khadivar | [Link](https://marketplace.visualstudio.com/items?itemName=rendinjast.amoled-black)
 - Ayu | teabyii | [Link](https://marketplace.visualstudio.com/items?itemName=teabyii.ayu)
 - Ayu Mirage PowerUp | geisslerh | [Link](https://marketplace.visualstudio.com/items?itemName=geisslerh.ayu-mirage-bold-italic)
@@ -126,6 +127,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Panda Theme | Panda Theme | [Link](https://marketplace.visualstudio.com/items?itemName=tinkertrain.theme-panda)
 - poimandres | poimandres | [Link](https://marketplace.visualstudio.com/items?itemName=pmndrs.pmndrs)
 - Roketi Theme | Marco Aurélio | [Link](https://marketplace.visualstudio.com/items?itemName=omarcoaur3lio.roteki-theme)
+- Rosé Pine | Rosé Pine | [Link](https://marketplace.visualstudio.com/items?itemName=mvllow.rose-pine)
 - Sorcerer | MarkThomasMiller | [Link](https://marketplace.visualstudio.com/items?itemName=MarkThomasMiller.sorcere)
 - Tokio Night | enkia | [Link](https://marketplace.visualstudio.com/items?itemName=enkia.tokyo-night)
 - Tokio Night Dark | Andrew X.Shah | [Link](https://marketplace.visualstudio.com/items?itemName=drewxs.tokyo-night-dark)
