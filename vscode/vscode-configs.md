@@ -173,6 +173,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
   "terminal.integrated.fontLigatures.enabled": true,
   "terminal.integrated.suggest.enabled": true,
   "terminal.integrated.cursorBlinking": true
+  "github.copilot.nextEditSuggestions.enabled": false
 }
 
 ```
