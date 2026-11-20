@@ -127,6 +127,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Moxer Theme | Equinusocio | [Link](https://marketplace.visualstudio.com/items?itemName=Equinusocio.moxer-theme)
 - Nautilus | Sam Marxz | [Link](https://marketplace.visualstudio.com/items?itemName=sammarxz.nautiulus-theme)
 - Night Owl | srah.drasner | [Link](https://marketplace.visualstudio.com/items?itemName=sdras.night-owl)
+- Material Nova | Dhaval Kurkutiya | [Link](https://marketplace.visualstudio.com/items?itemName=dhavalkurkutiya.vsc-material-nova)
 - One Monokai Theme | Joshua Azemoh | [Link](https://marketplace.visualstudio.com/items?itemName=azemoh.one-monokai)
 - Panda Theme | Panda Theme | [Link](https://marketplace.visualstudio.com/items?itemName=tinkertrain.theme-panda)
 - poimandres | poimandres | [Link](https://marketplace.visualstudio.com/items?itemName=pmndrs.pmndrs)
