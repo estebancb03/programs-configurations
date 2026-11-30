@@ -137,6 +137,7 @@ This is a compilation of some useful extensions, nice color themes and fonts for
 - Tokio Night | enkia | [Link](https://marketplace.visualstudio.com/items?itemName=enkia.tokyo-night)
 - Tokio Night Dark | Andrew X.Shah | [Link](https://marketplace.visualstudio.com/items?itemName=drewxs.tokyo-night-dark)
 - Vesper | Rauno Freiberg | [Link](https://marketplace.visualstudio.com/items?itemName=raunofreiberg.vesper)
+- Vitesse Theme | Anthony Fu | [Link](https://marketplace.visualstudio.com/items?itemName=antfu.theme-vitesse)
 - Vira | Vira | [Link](https://marketplace.visualstudio.com/items?itemName=vira.vsc-vira-theme)
 - Winter is Coming Theme | John Papa | [Link](https://marketplace.visualstudio.com/items?itemName=johnpapa.winteriscoming)
 
